@@ -1,4 +1,3 @@
-
 # YOLARA
 
 **Advancing access to justice, safe spaces and opportunities for disadvantaged children and young people.**
@@ -18,17 +17,17 @@ Our work brings together connected approaches to help children and young people 
 - **Access to justice:** Supporting children and young people navigating the justice system through legal assistance, rights awareness and advocacy.
 - **Safe spaces and prevention:** Working with communities to address vulnerability, reduce risks of criminalisation and strengthen resilience.
 - **Skills and opportunity:** Supporting pathways to practical skills, mentorship and economic participation.
-- **Digital justice innovation:** Exploring responsible and accessible technology that can reduce barriers to legal assistance and protect people's rights.
+- **Digital justice innovation:** Building responsible, accessible technology to reduce barriers to legal assistance and protect people's rights.
 
 ## HAKI by YOLARA
 
-[**HAKI**](https://haki.yolara.org) is YOLARA's digital justice initiative, designed to connect people navigating the criminal justice system with pro bono legal assistance.
+[**HAKI**](https://haki.yolara.org) is YOLARA's AI-enabled digital legal assistance and case-management platform.
 
-Our work explores how secure, accessible technology and responsible artificial intelligence can strengthen legal assistance while protecting privacy, confidentiality and human dignity.
+HAKI combines digital legal service delivery, secure case management and AI-assisted document intelligence. Its capabilities include OCR and document analysis, privacy-conscious pseudonymisation, AI-assisted case analysis and summarisation, and advocate and administrative workspaces. AI supports information-intensive tasks; legal decisions and professional responsibility remain with advocates.
 
-YOLARA is also exploring the feasibility of extending digital access to legal assistance into custodial settings. This work remains at the feasibility and institutional-engagement stage and is subject to the relevant findings and approvals.
+Explore the [**HAKI public project and technical documentation**](https://github.com/yolara254/haki-project), including the [platform profile](https://github.com/yolara254/haki-project/blob/main/docs/HAKI-PUBLIC-PROFILE.md).
 
-Explore the public project overview: [**HAKI Project on GitHub**](https://github.com/yolara254/haki-project).
+YOLARA is also exploring the feasibility of extending digital access to legal assistance into custodial settings. This work remains at the feasibility and institutional-engagement stage and is subject to relevant findings and approvals.
 
 ## Our approach
 
@@ -43,8 +42,9 @@ We believe that:
 ## Explore our work
 
 - **Organisation website:** https://www.yolara.org
-- **HAKI digital justice initiative:** https://haki.yolara.org
+- **HAKI digital justice platform:** https://haki.yolara.org
 - **HAKI project documentation:** https://github.com/yolara254/haki-project
+- **HAKI-EVAL research toolkit:** https://github.com/yolara254/haki-eval
 
 ---
 

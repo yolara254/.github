@@ -17,11 +17,13 @@ We work to strengthen access to justice, support safer and more resilient commun
 
 ## HAKI by YOLARA
 
-[**HAKI**](https://haki.yolara.org) is YOLARA's digital legal assistance and case-management platform. It provides a structured way for people to request legal assistance and for advocates to organise and manage matters through digital workflows.
+[**HAKI**](https://haki.yolara.org) is YOLARA's AI-enabled digital justice platform, bringing together digital legal assistance, case management and responsible AI development.
+
+HAKI is being developed to assist legal professionals with legal-document reading, optical character recognition (OCR), information extraction, pseudonymisation and case analysis. These capabilities are designed around human oversight, privacy safeguards and professional accountability.
+
+YOLARA is also undertaking **kiosk feasibility testing at Nairobi Industrial Area Prison** to assess how people in custody could access legal assistance through a controlled digital environment. The work considers secure sessions, document scanning, confidentiality, accessibility, device controls and institutional requirements. Any wider deployment remains subject to feasibility findings and relevant approvals.
 
 Explore the [**HAKI project and technical documentation**](https://github.com/yolara254/haki-project).
-
-YOLARA is also exploring the feasibility of extending digital access to legal assistance into custodial settings. This work remains at the feasibility and institutional-engagement stage and is subject to relevant findings and approvals.
 
 ## Explore our work
 
@@ -29,7 +31,7 @@ YOLARA is also exploring the feasibility of extending digital access to legal as
 - **HAKI digital platform:** https://haki.yolara.org
 - **HAKI project showcase:** https://github.com/yolara254/haki-project
 - **Reference architecture:** https://github.com/yolara254/haki-reference-architecture
-- **Responsible AI and privacy principles:** https://github.com/yolara254/haki-responsible-ai-privacy-framework
+- **Responsible AI and privacy framework:** https://github.com/yolara254/haki-responsible-ai-privacy-framework
 
 ---
 
